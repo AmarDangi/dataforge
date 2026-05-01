@@ -1,4 +1,4 @@
-# DataForge 🚀
+# DataForge 
 
 High-throughput CSV import/export system built with Rails, Sidekiq, and Redis.
 
